@@ -1,0 +1,1 @@
+(function(){var f=document.getElementById('map3d-iframe'),fr=f.parentNode;f.onload=function(){fr.classList.add('ready')};f.src='3d-model.html';setTimeout(function(){fr.classList.add('ready')},6000)})();
